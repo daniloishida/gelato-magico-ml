@@ -1,0 +1,40 @@
+# Ambiente virtual
+venv/
+env/
+ENV/
+.venv
+
+# Arquivos de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribuições
+dist/
+build/
+*.egg-info/
+*.egg
+
+# MLflow
+mlruns/
+.mlflow
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente
+.env
+.env.local

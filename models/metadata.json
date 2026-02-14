@@ -1,0 +1,9 @@
+{
+    "data_treinamento": "2026-02-14T16:00:08.420084",
+    "algoritmo": "LinearRegression",
+    "r2_score_teste": 0.8295624197586275,
+    "rmse_teste": 5.265171719492648,
+    "coeficiente": 11.500624577567974,
+    "intercepto": 59.82775751989188,
+    "scaler_usado": "StandardScaler"
+}
